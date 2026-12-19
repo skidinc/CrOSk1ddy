@@ -8,7 +8,7 @@ trap '' SIGINT SIGTSTP SIGTERM
 clear
 
 
-printf "            OSK1DDY            \n"
+printf "            CrOSk1ddy            \n"
 printf "--------------------------------\n"
 printf "  Skidxl Injection Persistence  \n"
 
@@ -63,7 +63,7 @@ if [ "$CHIP" = "ti50" ]; then
     gsctool -a -I AllowUnverifiedRo:always >/dev/null 2>&1 || true
 fi
 
-printf "BOOTING OSK1DDY PAYLOAD...\n"
+printf "BOOTING CrOSk1ddy PAYLOAD...\n"
 sleep 2
 
 (
