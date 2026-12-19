@@ -1,4 +1,4 @@
-# OSK1DDY [WIP]
+# CrOSk1ddy [WIP]
 v1.5.0
 
 ChromeOS unenrollment payload to be paired with any code execution exploit.
